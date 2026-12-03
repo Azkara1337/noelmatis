@@ -75,7 +75,7 @@ export const PARTENAIRES: Partenaire[] = [
   { nom: 'E.Leclerc', ville: 'Saint-Jean-du-Falga', logo: '/img/logos/leclerc.webp' },
   { nom: 'Optic 2000', ville: 'Pamiers' },
   { nom: 'Unikalo Peintures', ville: 'Pamiers' },
-  { nom: 'Chausson Matériaux', ville: 'Pamiers', logo: '/img/logos/chausson.webp' },
+  { nom: 'Baticlick', logo: '/img/logos/baticlick.webp' },
   { nom: 'BigMat Ariège', ville: 'Pamiers' },
   { nom: 'Maison Thiriet', ville: 'Pamiers', logo: '/img/logos/thiriet.webp' },
   { nom: 'Citroën', ville: 'Pamiers', logo: '/img/logos/citroen.webp' },
